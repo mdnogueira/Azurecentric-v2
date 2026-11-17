@@ -18,6 +18,6 @@
     "public/images/series/cybersecurity-in-practice/episode-04-access-lifecycle.pt.svg": "7bb41a248aed642fb8699d571caf7f06e88b1d7fa7834c5ebd8e36d495dedbef",
     "public/images/series/cybersecurity-in-practice/episode-04-access-lifecycle.svg": "d9a71c8a6b8d7ef15c3d141ad0fdc39caaf356326a51378ac08c3d22751408e6"
   },
-  "state": "approved_scheduled_pending_repository_commit",
+  "state": "approved; committed to main for future publication",
   "published": false
 }

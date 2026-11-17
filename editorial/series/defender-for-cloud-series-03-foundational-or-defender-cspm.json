@@ -18,6 +18,6 @@
     "public/images/series/defender-for-cloud/episode-03-plan-decision.pt.svg": "fa2880ce6d3a013536d8d1f8a10b16ed7dfb8804cf116325bbbc2bcb147baf8f",
     "public/images/series/defender-for-cloud/episode-03-plan-decision.svg": "6bfaa0a8dbd00c1621495b8748fd128abcfecd5583472a782b1de6c2a0f894e0"
   },
-  "state": "approved_scheduled_pending_repository_commit",
+  "state": "approved; committed to main for future publication",
   "published": false
 }
