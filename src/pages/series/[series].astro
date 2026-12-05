@@ -23,7 +23,7 @@ const posts=(await postsFor(lang)).filter(p=>p.data.translationKey.startsWith(pr
   <p class="intro">{description}</p>
   <p>{cadence}</p>
   <p>{pt?'Esta página reúne os artigos desta série, para que possa acompanhar os temas pela ordem em que são apresentados. Cada artigo desenvolve uma questão concreta, com exemplos, fontes e uma ação prática.':'This page brings the series articles together so you can follow the topics in order. Each article develops a concrete question, with examples, sources and a practical next action.'}</p>
-  <div class="episodes">{posts.map((p,i)=><a href={localePath(lang,`/posts/${postSlug(p)}`)} class="episode"><span>{pt?'Episódio':'Episode'} {i+1}</span><h2>{p.data.title}</h2><p>{p.data.description}</p><time datetime={p.data.pubDate.toISOString()}>{formatDate(p.data.pubDate,lang)}</time></a>)}</div>
+  <div class="episodes">{posts.map((p,i)=><a href={localePath(lang,`/posts/${postSlug(p)}`)} class="episode"><span>{pt?'Episódio':'Episode'} {Number(p.data.translationKey.match(/-(\d{2})-/)?.[1] ?? i+1)}</span><h2>{p.data.title}</h2><p>{p.data.description}</p><time datetime={p.data.pubDate.toISOString()}>{formatDate(p.data.pubDate,lang)}</time></a>)}</div>
   <p class="signature">Marcos Nogueira · <a href="https://www.linkedin.com/in/mdnoga/">LinkedIn</a></p>
  </main>
 </Base>

@@ -1,0 +1,25 @@
+{
+  "id": "weekly-cybersecurity-07-20261211",
+  "slug": "cybersecurity-in-practice-07-security-adoption-framework",
+  "review_revision": 1,
+  "review_hash": "be757bc10281eda947298ce972a6573d26f296d4fa74e60f85f087d158ece0aa",
+  "publish_at": "2026-12-11T11:00:00-05:00",
+  "kind": "series",
+  "approval_note": "All three EN/PT pairs and diagrams are approved. Publish the Entra article and schedule Defender 6 for 9 December and Cybersecurity 7 for 11 December, both at 11:00 Eastern.",
+  "approval_reaffirmed": "It's approved now! all the posts are approved",
+  "approved_at": "2026-12-05T00:13:43+00:00",
+  "approved_file_sha256": {
+    "src/content/posts/en/cybersecurity-in-practice-07-security-adoption-framework.md": "c48b076df804684f816c5b170803157572b99cedcdce5ff8f309e37088ff95b4",
+    "src/content/posts/pt/cybersecurity-in-practice-07-security-adoption-framework.md": "18f746d6868260ffacec77821d98b24c6f03372908edfe1113701fed3402acdc",
+    "public/images/series/cybersecurity-in-practice/episode-07-outcome-decision.pt.svg": "5b3a7aa3ceb730e0677791aae33742f5bf6cc031797caeef7a2b6f8702740813",
+    "public/images/series/cybersecurity-in-practice/episode-07-outcome-decision.svg": "a2188cd44097a229eba9a2143078f24014b5bd17f2b20e62f50fe09976d0adf0"
+  },
+  "release_file_sha256": {
+    "src/content/posts/en/cybersecurity-in-practice-07-security-adoption-framework.md": "83b14fffaccd8d8175df9cc8ccece618a63f84d24ce25e985034ddb16924baeb",
+    "src/content/posts/pt/cybersecurity-in-practice-07-security-adoption-framework.md": "56e80f7e4c2a56ec76f8d6253a22308ad496e0a2980c84c87516f1577a8aacf1",
+    "public/images/series/cybersecurity-in-practice/episode-07-outcome-decision.pt.svg": "5b3a7aa3ceb730e0677791aae33742f5bf6cc031797caeef7a2b6f8702740813",
+    "public/images/series/cybersecurity-in-practice/episode-07-outcome-decision.svg": "a2188cd44097a229eba9a2143078f24014b5bd17f2b20e62f50fe09976d0adf0"
+  },
+  "published": false,
+  "state": "approved_scheduled_pending_repository_commit"
+}

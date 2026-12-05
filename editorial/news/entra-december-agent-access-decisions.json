@@ -1,0 +1,27 @@
+{
+  "id": "3e43bd61f43445cb",
+  "slug": "entra-december-agent-access-decisions",
+  "review_revision": 2,
+  "review_hash": "7a48412b985c6325206587116cbb45f92bfb622ae5e0374cfe82a9b69f697507",
+  "publish_at": "2026-12-05T00:13:43+00:00",
+  "kind": "news",
+  "original_source_published_at": "2026-12-03T17:00:00+00:00",
+  "review_delivered_at": "2026-12-03T19:30:41+00:00",
+  "approval_note": "All three EN/PT pairs and diagrams are approved. Publish the Entra article and schedule Defender 6 for 9 December and Cybersecurity 7 for 11 December, both at 11:00 Eastern.",
+  "approval_reaffirmed": "It's approved now! all the posts are approved",
+  "approved_at": "2026-12-05T00:13:43+00:00",
+  "approved_file_sha256": {
+    "public/images/news/entra-december-decisions-en.svg": "740dc41aee85b7e880eb876c90e37beb7d7a6cb18f1654998c02f26eda264c72",
+    "src/content/posts/en/entra-december-agent-access-decisions.md": "82e0f44130f98cda1810ec7d485bda516e58f063cc34540cc9fec8cbbaa6b6ba",
+    "public/images/news/entra-december-decisions-pt.svg": "7f6a1b0cdb19663c2716cc8691604f43e49ea8845c310af567a7c898db1659d9",
+    "src/content/posts/pt/entra-december-agent-access-decisions.md": "f236c4c316839adb60722c1133de2c99f40ea143e2de46822b50627d264aad0c"
+  },
+  "release_file_sha256": {
+    "public/images/news/entra-december-decisions-en.svg": "740dc41aee85b7e880eb876c90e37beb7d7a6cb18f1654998c02f26eda264c72",
+    "src/content/posts/en/entra-december-agent-access-decisions.md": "62ba90f97e2d960b60f995d243569b127cbef6d3c805196c764a74a7c5e9f488",
+    "public/images/news/entra-december-decisions-pt.svg": "7f6a1b0cdb19663c2716cc8691604f43e49ea8845c310af567a7c898db1659d9",
+    "src/content/posts/pt/entra-december-agent-access-decisions.md": "e9280d028a2e70db52dfd6e40f3fd745d264dfd7791b685408364c9393f9507b"
+  },
+  "published": false,
+  "state": "approved_pending_deployment"
+}

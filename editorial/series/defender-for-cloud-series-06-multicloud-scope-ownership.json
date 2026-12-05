@@ -1,0 +1,25 @@
+{
+  "id": "weekly-defender-06-20261209",
+  "slug": "defender-for-cloud-series-06-multicloud-scope-ownership",
+  "review_revision": 1,
+  "review_hash": "fba8a6773b6fa75d8dae26f6f179a0c3a479a5725bfc64242827924216fa546a",
+  "publish_at": "2026-12-09T11:00:00-05:00",
+  "kind": "series",
+  "approval_note": "All three EN/PT pairs and diagrams are approved. Publish the Entra article and schedule Defender 6 for 9 December and Cybersecurity 7 for 11 December, both at 11:00 Eastern.",
+  "approval_reaffirmed": "It's approved now! all the posts are approved",
+  "approved_at": "2026-12-05T00:13:43+00:00",
+  "approved_file_sha256": {
+    "src/content/posts/en/defender-for-cloud-series-06-multicloud-scope-ownership.md": "8f07991771ed056dcec3a6807c401a19b8c89448f45ddc3e689f6a614fb68a07",
+    "src/content/posts/pt/defender-for-cloud-series-06-multicloud-scope-ownership.md": "668df8c09401e0fed49977ae0482841fc58611e3fd54610c76782c8aae43980d",
+    "public/images/series/defender-for-cloud/episode-06-multicloud-review.pt.svg": "dea999b65e96aeaef166d9677db9eddf640663da5e1bcece5f6305db394e9501",
+    "public/images/series/defender-for-cloud/episode-06-multicloud-review.svg": "23b0a038bb033b79ace7f469882b7264dc122090be1629b2b8207f1cc026767a"
+  },
+  "release_file_sha256": {
+    "src/content/posts/en/defender-for-cloud-series-06-multicloud-scope-ownership.md": "96bc1e7ef95dfe356efa930cfd992c0a9d083d384a243be9d229919db91c7809",
+    "src/content/posts/pt/defender-for-cloud-series-06-multicloud-scope-ownership.md": "9511e48d580f0ead28321e62253a6404a78b02d1a9a26cd684105589ebabbd5b",
+    "public/images/series/defender-for-cloud/episode-06-multicloud-review.pt.svg": "dea999b65e96aeaef166d9677db9eddf640663da5e1bcece5f6305db394e9501",
+    "public/images/series/defender-for-cloud/episode-06-multicloud-review.svg": "23b0a038bb033b79ace7f469882b7264dc122090be1629b2b8207f1cc026767a"
+  },
+  "published": false,
+  "state": "approved_scheduled_pending_repository_commit"
+}
