@@ -1,0 +1,25 @@
+{
+  "id": "5ce06a08b4064259",
+  "slug": "github-ai-scan-bulk-start-repository-review",
+  "title": "GitHub AI Scan in bulk: choose the batch, verify each repository",
+  "kind": "news",
+  "review_revision": 2,
+  "review_hash": "d3d0203d96adc451c0becaa39acda638fe2396b1e2ee1ad3e80f3c613e375a44",
+  "source_original_published_at": "2026-11-16T15:50:22+00:00",
+  "review_delivered_at": "2026-11-16T18:12:57+00:00",
+  "approval_note": "I said all posts are approved. Publish the older pending articles too, including Defender 4 and Cybersecurity 5.",
+  "approved_at": "2026-12-05T00:26:06+00:00",
+  "approved_file_sha256": {
+    "public/images/news/ai-scan-bulk-start-github.jpg": "417012a6cb1b8dfff2ef55b4ed2a8aa36c1765e1e538dbaf9a55141c051025b8",
+    "src/content/posts/en/github-ai-scan-bulk-start-repository-review.md": "c3fc1c122e24a04dabbafe920cb817ee06d730189d15b5102d91dfcfc479bf79",
+    "src/content/posts/pt/github-ai-scan-bulk-start-repository-review.md": "8c0a7fe568f9b572a6f4aad6e61fc2ba8d154e8e323a819b522ecaee55c9dc6d"
+  },
+  "release_file_sha256": {
+    "public/images/news/ai-scan-bulk-start-github.jpg": "417012a6cb1b8dfff2ef55b4ed2a8aa36c1765e1e538dbaf9a55141c051025b8",
+    "src/content/posts/en/github-ai-scan-bulk-start-repository-review.md": "4145d41686534155a20e44567d5c7a385842c78c42255a434932aa7e69ca836c",
+    "src/content/posts/pt/github-ai-scan-bulk-start-repository-review.md": "d8cd09e93666b99000548ad8ad1a6ad930b2f873497602f8462c19cd53202b49"
+  },
+  "publish_at": "2026-12-05T00:26:06+00:00",
+  "state": "approved_pending_deployment",
+  "published": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": "weekly-defender-04-20261125",
+  "slug": "defender-for-cloud-series-04-policy-onboarding-evidence",
+  "title": "Onboard Defender for Cloud with Azure Policy: verify what the policy proves",
+  "kind": "series",
+  "review_revision": 1,
+  "review_hash": "97a3309824f56ee78332512366709ccb5fbcfa7ef8fce70397d9d4ed08965f5f",
+  "previous_intended_date": "2026-11-25T11:00:00-05:00",
+  "approval_note": "I said all posts are approved. Publish the older pending articles too, including Defender 4 and Cybersecurity 5.",
+  "approved_at": "2026-12-05T00:26:06+00:00",
+  "approved_file_sha256": {
+    "src/content/posts/en/defender-for-cloud-series-04-policy-onboarding-evidence.md": "c6ba6e1f1dc91c12eb55efd592e7476668de0ab76cd968422d5e499a6f52dd49",
+    "src/content/posts/pt/defender-for-cloud-series-04-policy-onboarding-evidence.md": "8c6f34af5a3bf9f788a69d5819530dda26c3554313e1016ab5ff4ac8d9af9ec1",
+    "public/images/series/defender-for-cloud/episode-04-policy-rollout.pt.svg": "959747712927679b057e5396bf99dde4c7f2ffe45ecad7cbeac2dd7c0925df84",
+    "public/images/series/defender-for-cloud/episode-04-policy-rollout.svg": "be0e76941c28124bf7ccd7b50207e7f74053806f774ae42c22add1fd506175c0"
+  },
+  "release_file_sha256": {
+    "src/content/posts/en/defender-for-cloud-series-04-policy-onboarding-evidence.md": "5cc173764b14114174755b12b94fae1bf9e03da811ae7b60536b389c82136219",
+    "src/content/posts/pt/defender-for-cloud-series-04-policy-onboarding-evidence.md": "a236a521049e47a00bde98d9727652d4f3136531263f9487588a0cf4a85becd1",
+    "public/images/series/defender-for-cloud/episode-04-policy-rollout.pt.svg": "959747712927679b057e5396bf99dde4c7f2ffe45ecad7cbeac2dd7c0925df84",
+    "public/images/series/defender-for-cloud/episode-04-policy-rollout.svg": "be0e76941c28124bf7ccd7b50207e7f74053806f774ae42c22add1fd506175c0"
+  },
+  "publish_at": "2026-12-05T00:26:06+00:00",
+  "state": "approved_pending_deployment",
+  "published": false
+}

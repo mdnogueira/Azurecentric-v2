@@ -1,0 +1,27 @@
+{
+  "id": "60a962bb86b2443c",
+  "slug": "managing-github-ai-scan-at-scale-with-the-rest-api",
+  "title": "GitHub AI Scan: automate the setting, verify the scan",
+  "kind": "news",
+  "review_revision": 2,
+  "review_hash": "627219d2df9041f8afbc3f6054c0721e4af09d30d36bd6a3fc91069981fcd9de",
+  "source_original_published_at": "2026-11-13T12:22:41+00:00",
+  "review_delivered_at": "2026-11-13T17:33:57+00:00",
+  "approval_note": "I said all posts are approved. Publish the older pending articles too, including Defender 4 and Cybersecurity 5.",
+  "approved_at": "2026-12-05T00:26:06+00:00",
+  "approved_file_sha256": {
+    "public/images/news/ai-scan-settings-evidence-en.svg": "2fff8c1f02bad4a61bf8167ed5b84c102a08f8fc9116408c00bdb0bef11d16ea",
+    "public/images/news/ai-scan-settings-evidence-pt.svg": "a6fd702d6c3de11f0bd0ddb9d9fe0a7bc9994971f1da1508d2e50210448558a6",
+    "src/content/posts/en/managing-github-ai-scan-at-scale-with-the-rest-api.md": "c45a05810d238de0ae00b317b9a2561426c8d302c195adead2f747cc80a8ae81",
+    "src/content/posts/pt/managing-github-ai-scan-at-scale-with-the-rest-api.md": "121bc4a9e2ddfbe787b602fab10f97601f1b32acef4082aa9077dd1f8d6ff105"
+  },
+  "release_file_sha256": {
+    "public/images/news/ai-scan-settings-evidence-en.svg": "2fff8c1f02bad4a61bf8167ed5b84c102a08f8fc9116408c00bdb0bef11d16ea",
+    "public/images/news/ai-scan-settings-evidence-pt.svg": "a6fd702d6c3de11f0bd0ddb9d9fe0a7bc9994971f1da1508d2e50210448558a6",
+    "src/content/posts/en/managing-github-ai-scan-at-scale-with-the-rest-api.md": "62247ee0092e69217eb436603733f76c6e3129bf241d221dfc97d5312866f53f",
+    "src/content/posts/pt/managing-github-ai-scan-at-scale-with-the-rest-api.md": "2f74877536e4034a61939a96d0e1db75ebcfe6960cae6dd403f3884d5b677adb"
+  },
+  "publish_at": "2026-12-05T00:26:06+00:00",
+  "state": "approved_pending_deployment",
+  "published": false
+}

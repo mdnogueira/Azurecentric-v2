@@ -1,0 +1,25 @@
+{
+  "id": "5025568adf8d42cf",
+  "slug": "device-code-phishing-ai-coding-agents",
+  "title": "Device-code phishing: check the authorization behind the agent",
+  "kind": "news",
+  "review_revision": 2,
+  "review_hash": "2d47115da08fdaae77756e5e23dbbda232b09e7ff220d28077026b91c6933a17",
+  "source_original_published_at": "2026-11-17T15:00:00+00:00",
+  "review_delivered_at": "2026-11-17T17:16:55+00:00",
+  "approval_note": "I said all posts are approved. Publish the older pending articles too, including Defender 4 and Cybersecurity 5.",
+  "approved_at": "2026-12-05T00:26:06+00:00",
+  "approved_file_sha256": {
+    "public/images/news/device-code-copilot-outcomes-microsoft.webp": "d5d2bd724fec56c2628c3a3833ea46a654aa80c93fa297a80eeb818cc3f850c3",
+    "src/content/posts/en/device-code-phishing-ai-coding-agents.md": "f28df73175ba886d6866a8fb42b074fdf30fc322898367c43168f479e2753343",
+    "src/content/posts/pt/device-code-phishing-ai-coding-agents.md": "2a582dfcb3284dde12b1fada874f79c05153c89531ea21097bd4f3740c83aa48"
+  },
+  "release_file_sha256": {
+    "public/images/news/device-code-copilot-outcomes-microsoft.webp": "d5d2bd724fec56c2628c3a3833ea46a654aa80c93fa297a80eeb818cc3f850c3",
+    "src/content/posts/en/device-code-phishing-ai-coding-agents.md": "bb406334a5e47b163090d5a42b991ad321b4f64939af0758e93e9a8d8503e914",
+    "src/content/posts/pt/device-code-phishing-ai-coding-agents.md": "a68cf62a7e2a0fa58ce375702a7a005ec418e9bce3ac8ae5414c57cbba0491e6"
+  },
+  "publish_at": "2026-12-05T00:26:06+00:00",
+  "state": "approved_pending_deployment",
+  "published": false
+}

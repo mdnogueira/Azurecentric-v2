@@ -1,0 +1,25 @@
+{
+  "id": "081f5b357a8948a0",
+  "slug": "azure-cobalt-200-arm64-adoption-checks",
+  "title": "Azure Cobalt 200: verify the Arm64 fit before chasing the headline",
+  "kind": "news",
+  "review_revision": 2,
+  "review_hash": "d47e2fb9f74226aaecc79de90a0f98e7db901d5f79e8a46ef59faa3b4bc5e217",
+  "source_original_published_at": "2026-11-17T18:20:00+00:00",
+  "review_delivered_at": "2026-11-18T00:14:42+00:00",
+  "approval_note": "I said all posts are approved. Publish the older pending articles too, including Defender 4 and Cybersecurity 5.",
+  "approved_at": "2026-12-05T00:26:06+00:00",
+  "approved_file_sha256": {
+    "public/images/news/cobalt-200-server-microsoft.jpg": "b70c818f9ce01ef1eccd45619d7a627bc7dd8966428ade2e4b5d90ea038474a3",
+    "src/content/posts/en/azure-cobalt-200-arm64-adoption-checks.md": "4b0dc8cf3af2e7fda57ea117c44bc1bc6867d4c596e1b2e8ed3db751668aef1d",
+    "src/content/posts/pt/azure-cobalt-200-arm64-adoption-checks.md": "538532d2fab1a75e626fb0668e5db20b08d54df6760ede717213fbb6874190af"
+  },
+  "release_file_sha256": {
+    "public/images/news/cobalt-200-server-microsoft.jpg": "b70c818f9ce01ef1eccd45619d7a627bc7dd8966428ade2e4b5d90ea038474a3",
+    "src/content/posts/en/azure-cobalt-200-arm64-adoption-checks.md": "ff7836fdb2a0963354bf670f8d4ce64be5c2ecd6bea6d577ad7bd67af4a6aa4e",
+    "src/content/posts/pt/azure-cobalt-200-arm64-adoption-checks.md": "7b35f95b5de18e474747cafb887621b50cab740defca49b5713a985ec0965c1b"
+  },
+  "publish_at": "2026-12-05T00:26:06+00:00",
+  "state": "approved_pending_deployment",
+  "published": false
+}

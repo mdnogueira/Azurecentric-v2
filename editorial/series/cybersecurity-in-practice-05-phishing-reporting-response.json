@@ -1,0 +1,26 @@
+{
+  "id": "weekly-cybersecurity-05-20261127",
+  "slug": "cybersecurity-in-practice-05-phishing-reporting-response",
+  "title": "Malware, phishing and social engineering: verify the request and report the action",
+  "kind": "series",
+  "review_revision": 1,
+  "review_hash": "f90323e0e75f1506e1c776d92e100203ddadde6d531dbd9d2fd13fe766b6c4ed",
+  "previous_intended_date": "2026-11-27T11:00:00-05:00",
+  "approval_note": "I said all posts are approved. Publish the older pending articles too, including Defender 4 and Cybersecurity 5.",
+  "approved_at": "2026-12-05T00:26:06+00:00",
+  "approved_file_sha256": {
+    "src/content/posts/en/cybersecurity-in-practice-05-phishing-reporting-response.md": "62827223587847a676b03a8525549ea21970a14808cf651d66fbfe6b40de7d5a",
+    "src/content/posts/pt/cybersecurity-in-practice-05-phishing-reporting-response.md": "c15ede7b111f853bc5da4d68383bee411c0593d0afdf43d162f961b2bfb91961",
+    "public/images/series/cybersecurity-in-practice/episode-05-request-check.pt.svg": "f0a3536937e98354d29c3fc0c3d7473fc8b5f9a9aa5b1824b2a188a7dac46361",
+    "public/images/series/cybersecurity-in-practice/episode-05-request-check.svg": "90f4b7de694bb46e3ad25b12546d6f6ae7f42fad9dd9c4bbef2755a35c2d9a61"
+  },
+  "release_file_sha256": {
+    "src/content/posts/en/cybersecurity-in-practice-05-phishing-reporting-response.md": "0f36b6fa70b8e3d35451949c7a4cc0f79bbceac9d4c72a1da588094436b9a1fd",
+    "src/content/posts/pt/cybersecurity-in-practice-05-phishing-reporting-response.md": "c016691621dcadc28f47a020966940d86d236ef930b4a555a7b39d5e7656f1eb",
+    "public/images/series/cybersecurity-in-practice/episode-05-request-check.pt.svg": "f0a3536937e98354d29c3fc0c3d7473fc8b5f9a9aa5b1824b2a188a7dac46361",
+    "public/images/series/cybersecurity-in-practice/episode-05-request-check.svg": "90f4b7de694bb46e3ad25b12546d6f6ae7f42fad9dd9c4bbef2755a35c2d9a61"
+  },
+  "publish_at": "2026-12-05T00:26:06+00:00",
+  "state": "approved_pending_deployment",
+  "published": false
+}
