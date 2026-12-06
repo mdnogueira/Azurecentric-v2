@@ -1,0 +1,24 @@
+{
+  "id": "weekly-cybersecurity-06-20261204",
+  "slug": "cybersecurity-in-practice-06-vulnerabilities-attack-vectors",
+  "kind": "series",
+  "review_revision": 1,
+  "review_hash": "61dec4189ed641334a1ce9f103e62d6df7d7254c98c64479c8865349efd926ae",
+  "approval_note": "Both EN/PT pairs and diagrams are approved. Schedule Defender 5 for 7 December and Cybersecurity 6 for 8 December, both at 11:00 Eastern.",
+  "approved_at": "2026-12-06T00:04:52+00:00",
+  "publish_at": "2026-12-08T11:00:00-05:00",
+  "approved_file_sha256": {
+    "src/content/posts/en/cybersecurity-in-practice-06-vulnerabilities-attack-vectors.md": "4f3e41e5a923e387ee09dd403bd55c60f89233c40581f0a535f4770449cdbcde",
+    "src/content/posts/pt/cybersecurity-in-practice-06-vulnerabilities-attack-vectors.md": "d35173c811f6c424dd7679ff350d54af476ac4982125b782e8f3f95ec6d02658",
+    "public/images/series/cybersecurity-in-practice/episode-06-conditional-attack-path.pt.svg": "918e744286f441759968c64ec612b49b045603786d54bf13f1173998b9b47b7e",
+    "public/images/series/cybersecurity-in-practice/episode-06-conditional-attack-path.svg": "f28732523baa76a030bc459c79f9c5e3b91455d8df5ed752986572bccc67bcc1"
+  },
+  "release_file_sha256": {
+    "src/content/posts/en/cybersecurity-in-practice-06-vulnerabilities-attack-vectors.md": "98f216ce905d3890df1bd5b52b798e7bab86b5150b1f2f3e11f0f0ed55c3b12a",
+    "src/content/posts/pt/cybersecurity-in-practice-06-vulnerabilities-attack-vectors.md": "e2fca8e148db6cd46db937b2b922abafe6046f18080673366eff05e7476afabe",
+    "public/images/series/cybersecurity-in-practice/episode-06-conditional-attack-path.pt.svg": "918e744286f441759968c64ec612b49b045603786d54bf13f1173998b9b47b7e",
+    "public/images/series/cybersecurity-in-practice/episode-06-conditional-attack-path.svg": "f28732523baa76a030bc459c79f9c5e3b91455d8df5ed752986572bccc67bcc1"
+  },
+  "published": false,
+  "state": "approved_scheduled_pending_repository_commit"
+}

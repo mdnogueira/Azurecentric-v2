@@ -1,0 +1,24 @@
+{
+  "id": "weekly-defender-05-20261202",
+  "slug": "defender-for-cloud-series-05-app-service-protection-scope",
+  "kind": "series",
+  "review_revision": 1,
+  "review_hash": "9c1937a1db651e22a08206f105089c2c6062e4e0e1a804dd2e3bf6a33d791f6a",
+  "approval_note": "Both EN/PT pairs and diagrams are approved. Schedule Defender 5 for 7 December and Cybersecurity 6 for 8 December, both at 11:00 Eastern.",
+  "approved_at": "2026-12-06T00:04:52+00:00",
+  "publish_at": "2026-12-07T11:00:00-05:00",
+  "approved_file_sha256": {
+    "src/content/posts/en/defender-for-cloud-series-05-app-service-protection-scope.md": "f4cb499197c060a47d6527952d799058dee00cf22e9d8c39a29c0b46063d5732",
+    "src/content/posts/pt/defender-for-cloud-series-05-app-service-protection-scope.md": "e57f7b6cf369961691bc718d629aa2af1f6f6e1384a81c14d2f596b3ce200c82",
+    "public/images/series/defender-for-cloud/episode-05-app-service-scope.pt.svg": "ce25b6f87ce76ef6b87361e322801cd774fc171ec2a54addaed348df956f2d5b",
+    "public/images/series/defender-for-cloud/episode-05-app-service-scope.svg": "4f81dea42a688ce838f15f6fb6d5a51baf732bd98b3309cf3abcf0aebeacd89b"
+  },
+  "release_file_sha256": {
+    "src/content/posts/en/defender-for-cloud-series-05-app-service-protection-scope.md": "eef6385b408fac73189e7695bebfeb68d7e1d8090933b5cf4a4d7ead85c528f5",
+    "src/content/posts/pt/defender-for-cloud-series-05-app-service-protection-scope.md": "82b4becb2d4b867f5d5478a23d51ed26fd94e9eb471a8a04e8a8f19bda38a759",
+    "public/images/series/defender-for-cloud/episode-05-app-service-scope.pt.svg": "ce25b6f87ce76ef6b87361e322801cd774fc171ec2a54addaed348df956f2d5b",
+    "public/images/series/defender-for-cloud/episode-05-app-service-scope.svg": "4f81dea42a688ce838f15f6fb6d5a51baf732bd98b3309cf3abcf0aebeacd89b"
+  },
+  "published": false,
+  "state": "approved_scheduled_pending_repository_commit"
+}
