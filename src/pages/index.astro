@@ -1,5 +1,4 @@
 ---
-import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import PostRow from '../components/PostRow.astro';
@@ -7,10 +6,9 @@ import EpisodeCard from '../components/EpisodeCard.astro';
 import VideoCard from '../components/VideoCard.astro';
 import ListenBlock from '../components/ListenBlock.astro';
 import CategoryList from '../components/CategoryList.astro';
-import hero from '../assets/hero.png';
 import { site, youtubeChannels } from '../../site.config.mjs';
 import { getLang, useTranslations, localePath } from '../i18n/utils';
-import { postsFor, categoryCounts } from '../lib/posts';
+import { postsFor, categoryCounts, categoryTopic } from '../lib/posts';
 import { episodes, videosFor } from '../lib/feeds';
 
 const lang = getLang(Astro.currentLocale);
@@ -23,18 +21,23 @@ const cats = (await categoryCounts(lang)).slice(0, 6);
 const latestEpisode = episodes()[0];
 const channel = youtubeChannels[0];
 const videos = videosFor(channel.slug).slice(0, 3);
+// The last word of the headline takes the ember of the mark.
+const headline = site.tagline[lang].trim();
+const cut = headline.lastIndexOf(' ');
 ---
 <Base title={site.name} active="home">
-  <section class="hero">
-    <Image src={hero} alt="" class="hero-img" widths={[480, 800, 1400]} sizes="100vw" format="avif" loading="eager" fetchpriority="high" />
+  <section class="hero night">
     <div class="container hero-inner">
       <div class="hero-text">
         <p class="eyebrow">{t('home.eyebrow')}</p>
-        <h1>{site.tagline[lang]}</h1>
+        <h1>{cut > 0 ? <>{headline.slice(0, cut) + ' '}<em>{headline.slice(cut + 1)}</em></> : headline}</h1>
         <p class="lead">{site.description[lang]}</p>
         <div class="chips hs">
-          {cats.map((c) => <a href={localePath(lang, `/categories/${c.key}`)} class="chip">{c.name}</a>)}
+          {cats.map((c) => <a href={localePath(lang, `/categories/${c.key}`)} class="chip has-dot" data-topic={categoryTopic(c.key)}>{c.name}</a>)}
         </div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">
+        <span class="lit"><img src="/images/logo-mark.svg" alt="" width="888" height="670" fetchpriority="high" /></span>
       </div>
       {latestEpisode && (
         <div class="hero-episode">
@@ -42,7 +45,7 @@ const videos = videosFor(channel.slug).slice(0, 3);
             <h2>{t('home.latestEpisode')}</h2>
             <a href={localePath(lang, '/podcast')}>{t('home.podcast')} →</a>
           </div>
-          <EpisodeCard episode={latestEpisode} />
+          <EpisodeCard episode={latestEpisode} strip />
         </div>
       )}
     </div>
@@ -104,11 +107,36 @@ const videos = videosFor(channel.slug).slice(0, 3);
 </Base>
 
 <style>
-  .hero { position: relative; overflow: hidden; background: #1c395f; }
-  .hero-img { width: 100%; height: 200px; object-fit: cover; object-position: 50% 40%; }
-  .hero-inner { display: flex; flex-direction: column; gap: 22px; padding-block: 18px 22px; }
-  .hero-text { display: flex; flex-direction: column; gap: 12px; }
-  .hero-episode { display: flex; flex-direction: column; gap: 10px; }
+  /* The hero is the brand's own scene: the night ground, the mark lit at the centre, rings spreading from it. */
+  .hero {
+    position: relative; overflow: hidden; isolation: isolate; border-bottom: 1px solid var(--line);
+    background:
+      radial-gradient(70% 90% at 50% 12%, rgba(43, 116, 246, 0.34), rgba(43, 116, 246, 0) 70%),
+      radial-gradient(60% 60% at 0% 100%, rgba(74, 47, 196, 0.42), rgba(74, 47, 196, 0) 70%),
+      radial-gradient(50% 50% at 100% 100%, rgba(255, 122, 69, 0.2), rgba(255, 122, 69, 0) 70%),
+      var(--grad-night);
+  }
+  .hero-inner { display: flex; flex-direction: column; gap: 22px; padding-block: 26px 24px; }
+  .hero-text { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 12px; }
+  .hero-text h1 em { font-style: normal; background: var(--grad-ember); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero-episode { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 10px; }
+  .hero-episode :global(.card) {
+    background: rgba(255, 255, 255, 0.06); border-color: var(--line-strong);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  }
+  .hero-mark { --mw: 148px; order: -1; display: flex; justify-content: center; padding-block: 10px 4px; }
+  .lit { position: relative; width: var(--mw); }
+  .lit img { position: relative; width: 100%; height: auto; filter: drop-shadow(0 calc(var(--mw) * 0.07) calc(var(--mw) * 0.18) rgba(43, 116, 246, 0.55)); }
+  /* the rings and the ember glow sit on the point the ribbon curls towards (51.5% × 51.2% of the mark) */
+  .lit::before, .lit::after { content: ''; position: absolute; left: 51.5%; top: 51.2%; pointer-events: none; }
+  .lit::before {
+    width: calc(var(--mw) * 4.6); height: calc(var(--mw) * 4.6); transform: translate(-50%, -50%);
+    background: url('/images/hero-rings.svg') center / contain no-repeat;
+  }
+  .lit::after {
+    width: calc(var(--mw) * 0.9); height: calc(var(--mw) * 0.9); transform: translate(-58%, -14%);
+    background: radial-gradient(closest-side, rgba(255, 122, 69, 0.34), rgba(255, 122, 69, 0));
+  }
   .mobile-only { display: flex; }
   .desktop-only { display: none; }
   .home-cols > .main, .home-cols > .side { display: contents; }
@@ -123,13 +151,21 @@ const videos = videosFor(channel.slug).slice(0, 3);
   .older { display: none; align-self: flex-start; }
 
   @media (min-width: 900px) {
-    .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.6; object-position: 50% 50%; }
-    .hero-inner { position: relative; flex-direction: row; flex-wrap: wrap; gap: 32px; padding-block: 72px 64px; align-items: stretch; }
-    .hero-text { flex: 1 1 420px; min-width: 0; justify-content: center; gap: 16px; }
-    .hero-text .lead { color: #d4e9f6; }
-    .hero-text .chip { background: #17325a; border-color: #3d6da0; color: #fff; }
-    .hero-episode { flex: 1 1 360px; max-width: 460px; }
-    .hero-episode :global(.card) { background: #17325a; border: 1px solid #3d6da0; height: 100%; }
+    .hero {
+      background:
+        radial-gradient(46% 80% at 78% 42%, rgba(43, 116, 246, 0.4), rgba(43, 116, 246, 0) 72%),
+        radial-gradient(50% 70% at 0% 100%, rgba(74, 47, 196, 0.45), rgba(74, 47, 196, 0) 70%),
+        radial-gradient(30% 50% at 100% 100%, rgba(255, 122, 69, 0.2), rgba(255, 122, 69, 0) 70%),
+        var(--grad-night);
+    }
+    .hero-inner {
+      display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); grid-template-areas: 'text mark' 'episode episode';
+      align-items: center; gap: 44px 32px; padding-block: 76px 36px;
+    }
+    .hero-text { grid-area: text; gap: 18px; }
+    .hero-text .lead { max-width: 52ch; }
+    .hero-mark { --mw: min(330px, 28vw); grid-area: mark; order: 0; padding: 0; }
+    .hero-episode { grid-area: episode; }
     .mobile-only { display: none; }
     .desktop-only { display: block; }
     .home-cols > .main { display: flex; }

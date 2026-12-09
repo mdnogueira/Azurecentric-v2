@@ -81,6 +81,7 @@ export const youtubeChannels = [
 ];
 
 // Categories: the key is what you write in a post's front-matter (`category: networking`).
+// `topic` picks the colour of the category's label: 'security' or 'ai'; without it the category is 'cloud'.
 export const categories = {
   compute: { en: 'Virtual machines', pt: 'Máquinas virtuais', icon: 'server' },
   networking: { en: 'Networking', pt: 'Rede', icon: 'network' },
@@ -92,12 +93,12 @@ export const categories = {
   'hyper-v': { en: 'Hyper-V', pt: 'Hyper-V', icon: 'layers' },
   'windows-server': { en: 'Windows Server & System Center', pt: 'Windows Server e System Center', icon: 'grid' },
   cloud: { en: 'Cloud & news', pt: 'Cloud e notícias', icon: 'cloud' },
-  "cloud-security": {"en": "Cloud security", "pt": "Segurança na nuvem", "icon": "shield"},
-  "identity-access": {"en": "Identity & access", "pt": "Identidade e acesso", "icon": "user"},
-  "security-copilot": {"en": "Microsoft Security Copilot", "pt": "Microsoft Security Copilot", "icon": "shield"},
-  "siem-xdr": {"en": "SIEM & XDR", "pt": "SIEM e XDR", "icon": "pulse"},
+  "cloud-security": {"en": "Cloud security", "pt": "Segurança na nuvem", "icon": "shield", "topic": "security"},
+  "identity-access": {"en": "Identity & access", "pt": "Identidade e acesso", "icon": "user", "topic": "security"},
+  "security-copilot": {"en": "Microsoft Security Copilot", "pt": "Microsoft Security Copilot", "icon": "shield", "topic": "security"},
+  "siem-xdr": {"en": "SIEM & XDR", "pt": "SIEM e XDR", "icon": "pulse", "topic": "security"},
   "app-paas": {"en": "Azure application PaaS", "pt": "Aplicações PaaS no Azure", "icon": "box"},
-  "hpc-ai": {"en": "Azure HPC & AI infrastructure", "pt": "Infraestrutura HPC e IA no Azure", "icon": "server"},
+  "hpc-ai": {"en": "Azure HPC & AI infrastructure", "pt": "Infraestrutura HPC e IA no Azure", "icon": "server", "topic": "ai"},
   "hybrid-migration": {"en": "Azure hybrid & migration", "pt": "Azure híbrido e migração", "icon": "cloud"},
   "integration": {"en": "Azure integration PaaS", "pt": "Integração PaaS no Azure", "icon": "layers"},
   "operations": {"en": "Azure operations & management", "pt": "Operações e gestão do Azure", "icon": "pulse"},

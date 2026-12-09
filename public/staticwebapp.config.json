@@ -104,6 +104,7 @@
     ".avif": "image/avif",
     ".webp": "image/webp",
     ".woff2": "font/woff2",
+    ".webmanifest": "application/manifest+json",
     ".pf_meta": "application/octet-stream",
     ".pf_index": "application/octet-stream",
     ".pf_fragment": "application/octet-stream",

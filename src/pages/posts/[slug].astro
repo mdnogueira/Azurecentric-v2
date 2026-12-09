@@ -6,7 +6,7 @@ import Icon from '../../components/Icon.astro';
 import PlayIcon from '../../components/PlayIcon.astro';
 import { site } from '../../../site.config.mjs';
 import { getLang, useTranslations, localePath, formatDate, formatDuration } from '../../i18n/utils';
-import { allPosts, postsFor, postLang, postSlug, categoryName, readingTime, translationOf, type Post } from '../../lib/posts';
+import { allPosts, postsFor, postLang, postSlug, categoryName, categoryTopic, readingTime, translationOf, type Post } from '../../lib/posts';
 import { episodes } from '../../lib/feeds';
 
 export async function getStaticPaths() {
@@ -50,7 +50,7 @@ const cover = post.data.cover;
     <article>
       <header class="section">
         <div class="meta muted">
-          <a href={localePath(lang, `/categories/${post.data.category}`)} class="tag">{categoryName(post.data.category, lang)}</a>
+          <a href={localePath(lang, `/categories/${post.data.category}`)} class="tag" data-topic={categoryTopic(post.data.category)}>{categoryName(post.data.category, lang)}</a>
           <span>{readingTime(post)} {t('post.minRead')}</span>
           <span aria-hidden="true">·</span>
           <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate, lang)}</time>
@@ -89,7 +89,7 @@ const cover = post.data.cover;
           <section class="card listen">
             <span class="eyebrow" style="color: var(--muted)">{t('post.listen')}</span>
             <a href={localePath(lang, '/podcast')} class="ep">
-              <span class="ep-play" aria-hidden="true"><PlayIcon size={20} color="#fff" /></span>
+              <span class="ep-play" aria-hidden="true"><PlayIcon size={20} /></span>
               <span class="row-text">
                 <span class="row-title">{episode.number ? `#${episode.number} — ` : ''}{episode.title}</span>
                 <span class="row-meta">{episode.durationSeconds ? formatDuration(episode.durationSeconds, lang) : ''}</span>
@@ -115,24 +115,25 @@ const cover = post.data.cover;
 
 <style>
   .article { max-width: 820px; }
+  article > header { margin-bottom: 24px; }
   .meta { display: flex; align-items: center; gap: 8px; font-size: 13px; flex-wrap: wrap; }
-  h1 { font-size: clamp(28px, 5vw, 40px); }
+  h1 { font-size: clamp(27px, 4.6vw, 42px); line-height: 1.1; }
   .byline { display: flex; align-items: center; gap: 10px; padding-bottom: 16px; border-bottom: 1px solid var(--line); font-size: 13px; }
-  .avatar { width: 32px; height: 32px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; }
+  .avatar { width: 32px; height: 32px; border-radius: 999px; background: var(--grad-deep); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 11.5px; font-weight: 600; }
   .who { display: flex; flex-direction: column; gap: 1px; }
-  .share { margin-left: auto; border: 1px solid var(--line); border-radius: 999px; }
-  .notice { margin: 0; padding: 10px 14px; border-radius: 10px; background: var(--card); font-size: 14px; color: var(--muted); }
-  .cover { border-radius: 14px; width: 100%; height: auto; }
+  .share { margin-left: auto; border: 1px solid var(--line-strong); border-radius: 999px; }
+  .notice { margin: 0; padding: 10px 14px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--card); font-size: 14px; color: var(--muted); }
+  .cover { border-radius: var(--radius-lg); width: 100%; height: auto; }
   .toc { border: 1px solid var(--line-strong); }
-  .toc summary { list-style: none; padding: 12px 14px; font-size: 14px; font-weight: 600; display: flex; align-items: center; justify-content: space-between; cursor: pointer; min-height: 44px; }
+  .toc summary { list-style: none; padding: 12px 16px; font-family: var(--font-display); font-size: 13.5px; font-weight: 600; display: flex; align-items: center; justify-content: space-between; cursor: pointer; min-height: 44px; }
   .toc summary::-webkit-details-marker { display: none; }
-  .toc ol { margin: 0; padding: 0 14px 12px 30px; font-size: 14px; line-height: 1.9; color: var(--muted); }
+  .toc ol { margin: 0; padding: 0 16px 14px 34px; font-size: 14px; line-height: 1.9; color: var(--muted); }
   .post-footer { padding-top: 10px; gap: 18px; }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; }
   .chip.small { padding: 7px 12px; font-size: 13px; background: transparent; }
   .listen { padding: 16px; display: flex; flex-direction: column; gap: 8px; }
   .ep { display: flex; align-items: center; gap: 12px; color: var(--text); }
-  .ep-play { width: 44px; height: 44px; border-radius: 10px; background: var(--azure); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .ep-play { width: 44px; height: 44px; border-radius: 999px; background: var(--grad-ember); color: var(--accent-ink); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .next { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; color: var(--text); border: 1px solid var(--line-strong); }
 </style>
 
@@ -162,7 +163,7 @@ const cover = post.data.cover;
     btn.type = 'button';
     btn.textContent = 'Copy';
     btn.className = 'copy';
-    btn.style.cssText = 'position:absolute;top:8px;right:8px;height:30px;padding:0 10px;border-radius:8px;border:1px solid var(--line-strong);background:var(--card);color:var(--text);font-size:12px;font-weight:600;cursor:pointer';
+    btn.style.cssText = 'position:absolute;top:8px;right:8px;height:30px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:#0d183f;color:#fff;font-family:var(--font-display);font-size:11.5px;font-weight:600;cursor:pointer';
     pre.style.position = 'relative';
     btn.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(pre.innerText); btn.textContent = 'Copied'; setTimeout(() => (btn.textContent = 'Copy'), 1500); } catch {}

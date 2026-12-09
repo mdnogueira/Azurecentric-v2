@@ -4,7 +4,7 @@ import Icon from '../../components/Icon.astro';
 import PostRow from '../../components/PostRow.astro';
 import CategoryList from '../../components/CategoryList.astro';
 import { getLang, useTranslations, localePath } from '../../i18n/utils';
-import { postsFor, categoryCounts, allTags } from '../../lib/posts';
+import { postsFor, categoryCounts, categoryTopic, allTags } from '../../lib/posts';
 import { categories } from '../../../site.config.mjs';
 
 const lang = getLang(Astro.currentLocale);
@@ -27,7 +27,7 @@ const iconOf = (key: string) => (categories as Record<string, { icon: string }>)
           </button>
           <div class="cat-strip">
             {cats.map((c) => (
-              <a href={localePath(lang, `/categories/${c.key}`)} class="chip"><Icon name={iconOf(c.key)} size={16} /> {c.name} <span class="muted">{c.count}</span></a>
+              <a href={localePath(lang, `/categories/${c.key}`)} class="chip" data-topic={categoryTopic(c.key)}><Icon name={iconOf(c.key)} size={16} /> {c.name} <span class="muted">{c.count}</span></a>
             ))}
           </div>
         </section>
@@ -59,12 +59,13 @@ const iconOf = (key: string) => (categories as Record<string, { icon: string }>)
 
 <style>
   .search-field {
-    display: flex; align-items: center; gap: 10px; height: 48px; padding: 0 14px; border-radius: 12px;
-    background: var(--card); border: 1px solid var(--line-strong); color: var(--muted); font-size: 16px; cursor: pointer; text-align: left;
+    display: flex; align-items: center; gap: 10px; height: 50px; padding: 0 18px; border-radius: 999px;
+    background: var(--chip); border: 1px solid var(--line-strong); color: var(--muted); font-size: 16px; cursor: pointer; text-align: left;
   }
   .cat-strip { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scrollbar-width: none; }
   .cat-strip::-webkit-scrollbar { display: none; }
   .cat-strip .chip { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; white-space: nowrap; }
+  .cat-strip .chip :global(svg) { color: var(--dot); }
   .cat-strip .muted { font-size: 12px; }
   @media (min-width: 900px) { .cat-strip { display: none; } }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; }

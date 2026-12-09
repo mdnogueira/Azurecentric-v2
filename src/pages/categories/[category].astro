@@ -5,7 +5,7 @@ import PostCard from '../../components/PostCard.astro';
 import PostRow from '../../components/PostRow.astro';
 import { categories } from '../../../site.config.mjs';
 import { getLang, useTranslations, localePath } from '../../i18n/utils';
-import { postsFor, categoryName, allPosts } from '../../lib/posts';
+import { postsFor, categoryName, categoryTopic, allPosts } from '../../lib/posts';
 
 export async function getStaticPaths() {
   // Only categories that have at least one post get a page.
@@ -33,7 +33,7 @@ const icon = (categories as Record<string, { icon: string }>)[category!]?.icon ?
         <a href={localePath(lang, '/posts')}>{t('posts.title')}</a><span aria-hidden="true">/</span><span>{name}</span>
       </nav>
       <div class="title-row">
-        <span class="cat-icon card" aria-hidden="true"><Icon name={icon} size={26} /></span>
+        <span class="cat-icon card" data-topic={categoryTopic(category!)} aria-hidden="true"><Icon name={icon} size={26} /></span>
         <h1>{name}</h1>
       </div>
       <p class="lead">{posts.length === 1 ? t('posts.count.one') : t('posts.count', { count: posts.length })}, {t('category.newest')}.</p>
@@ -72,7 +72,7 @@ const icon = (categories as Record<string, { icon: string }>)[category!]?.icon ?
   .crumb { font-size: 13px; display: flex; gap: 6px; }
   .crumb a { color: var(--muted); }
   .title-row { display: flex; align-items: center; gap: 12px; }
-  .cat-icon { width: 48px; height: 48px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; color: var(--link); flex-shrink: 0; }
+  .cat-icon { width: 52px; height: 52px; border-radius: 16px; display: inline-flex; align-items: center; justify-content: center; color: var(--dot); border-color: var(--dot); flex-shrink: 0; }
   .filters { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .filters .chips { min-width: 0; flex: 1; }
   .chip.small { padding: 6px 11px; font-size: 13px; background: transparent; }
@@ -81,5 +81,5 @@ const icon = (categories as Record<string, { icon: string }>)[category!]?.icon ?
     .cards { flex-direction: row; flex-wrap: wrap; }
     .cards > :global(*) { flex: 1 1 240px; min-width: 0; }
   }
-  .feed { width: 36px; height: 36px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .feed { width: 36px; height: 36px; border-radius: 999px; background: var(--grad-ember); color: var(--accent-ink); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
 </style>

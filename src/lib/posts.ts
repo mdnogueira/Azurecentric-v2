@@ -46,6 +46,12 @@ export function categoryName(key: string, lang: Lang): string {
   return c ? c[lang] : key;
 }
 
+/** Cloud, security or AI: the colour of the category's label. */
+export function categoryTopic(key: string): 'cloud' | 'security' | 'ai' {
+  const topic = (categories as Record<string, { topic?: string }>)[key]?.topic;
+  return topic === 'security' || topic === 'ai' ? topic : 'cloud';
+}
+
 export function readingTime(post: Post): number {
   if (post.data.readingTime) return post.data.readingTime;
   const words = (post.body ?? '').split(/\s+/).filter(Boolean).length;
