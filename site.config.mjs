@@ -8,8 +8,8 @@ export const site = {
     pt: 'Azure, explicado a partir do terreno.',
   },
   description: {
-    en: 'Posts, a podcast and video series about Microsoft Azure by Marcos Nogueira.',
-    pt: 'Artigos, um podcast e séries de vídeo sobre Microsoft Azure, por Marcos Nogueira.',
+    en: 'Learn Azure the way it is really used: articles, a podcast and video series on cloud, security and AI.',
+    pt: 'Aprenda Azure como ele se usa na prática: artigos, um podcast e séries de vídeo sobre cloud, segurança e IA.',
   },
   social: {
     youtube: 'https://www.youtube.com/@azurecentric',
