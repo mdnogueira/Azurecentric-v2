@@ -1,7 +1,7 @@
 ---
 title: "A minha fase Assess: construir uma referência de segurança que consiga explicar"
 description: "Defina o âmbito da avaliação de um serviço, distinga evidência de incógnitas e acorde a próxima validação na fase Assess."
-pubDate: "2026-12-24T16:20:30+00:00"
+pubDate: "2026-12-18T11:00:00-05:00"
 language: "pt-PT"
 category: "cloud-security"
 tags: ["cybersecurity", "zero-trust", "governance", "security-architecture"]

@@ -1,7 +1,7 @@
 ---
 title: "Defender for Cloud changes: turn the release note into a verified runbook update"
 description: "Review Arc proxy support for Defender for SQL as an operational change: scope, installed version, permissions, protection evidence and billing."
-pubDate: "2026-12-24T16:20:30+00:00"
+pubDate: "2026-12-23T11:00:00-05:00"
 language: "en-CA"
 category: cloud-security
 tags: ["defender-for-cloud", "azure-arc", "sql-server", "operations"]

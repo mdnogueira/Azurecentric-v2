@@ -1,7 +1,7 @@
 ---
 title: "Priorizar os riscos que a equipa da aplicação consegue tratar"
 description: "Transforme o contexto de risco do Defender for Cloud numa decisão de remediação com responsável, permissões e evidência do resultado."
-pubDate: "2026-12-24T16:20:30+00:00"
+pubDate: "2026-12-16T11:00:00-05:00"
 language: "pt-PT"
 category: "cloud-security"
 tags: ["defender-for-cloud", "cloud-security", "cspm", "governance"]

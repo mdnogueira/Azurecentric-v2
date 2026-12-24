@@ -1,7 +1,7 @@
 ---
 title: "My Assess phase: build a security baseline you can explain"
 description: "Bound a service assessment, distinguish evidence from unknowns and agree the next validation. A practical worksheet for the Assess phase."
-pubDate: "2026-12-24T16:20:30+00:00"
+pubDate: "2026-12-18T11:00:00-05:00"
 language: "en-CA"
 category: "cloud-security"
 tags: ["cybersecurity", "zero-trust", "governance", "security-architecture"]

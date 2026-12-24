@@ -1,7 +1,7 @@
 ---
 title: "Prioritize the risks your application team can actually address"
 description: "Turn Defender for Cloud risk context into an owned remediation decision, with plan checks, permissions and evidence of the result."
-pubDate: "2026-12-24T16:20:30+00:00"
+pubDate: "2026-12-16T11:00:00-05:00"
 language: "en-CA"
 category: "cloud-security"
 tags: ["defender-for-cloud", "cloud-security", "cspm", "governance"]

@@ -1,7 +1,7 @@
 ---
 title: "Alterações no Defender for Cloud: transforme a nota de versão numa atualização verificada do procedimento"
 description: "Analise o suporte de Arc proxy no Defender for SQL: âmbito, versão instalada, permissões, evidências de proteção e faturação."
-pubDate: "2026-12-24T16:20:30+00:00"
+pubDate: "2026-12-23T11:00:00-05:00"
 language: "pt-PT"
 category: cloud-security
 tags: ["defender-for-cloud", "azure-arc", "sql-server", "operations"]
